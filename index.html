@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #ff6b6b;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.7);
+        }
+
+        .content-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .clickable-text {
+            cursor: pointer;
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .clickable-text:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .clickable-image {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 10px;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            filter: saturate(1);
+            box-shadow: 0 0 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .clickable-image:hover {
+            transform: scale(1.1);
+            filter: saturate(1.5) hue-rotate(15deg);
+        }
+
+        @keyframes glow {
+            0% { box-shadow: 0 0 15px rgba(255, 107, 107, 0.3); }
+            50% { box-shadow: 0 0 25px rgba(255, 107, 107, 0.8), 0 0 35px rgba(255, 215, 0, 0.6); }
+            100% { box-shadow: 0 0 15px rgba(255, 107, 107, 0.3); }
+        }
+
+        .glow-animation {
+            animation: glow 2s infinite;
+        }
+
+        .message-timestamp {
+            color: #888;
+            font-style: italic;
+            margin-top: 10px;
+        }
+
+        .voice-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1000;
+        }
+
+        .voice-indicator.active {
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .clickable-image {
+                width: 150px;
+                height: 112px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="voice-indicator">AI Voice Playing...</div>
+
+    <div class="container">
+        <h1>Polygamy vs Traditional Relationships</h1>
+
+        <div class="content-section">
+            <p><span class="clickable-text" data-text="Ako si Kaya. Edad 30, may 100 na jowa. Edad 40, may 1,000. Edad 50, may 1 milyon. Edad 60, may 1 trilyon. Edad 70-100, walang katapusang pambabae – matira matibay – kasi ang mga ex ko ay mga ex-monogamy at ex-bigamy. Ano'ng hindi maka-move on? Marami ang masaya, kinonsulta ko, pero may iba pa naman. Basta, akin ang akin. Hindi ako tanga. Kapag ex na, gawin mong tanga, iwan mo ang ex. Concubinage kami (patayin siya!), adultery (ex na may third party!). Hayop sila! Kaya ang mga ex ko, 10 years na, 10 ex ha! Matuto kang mangalahati, matuto kang mampikot, at matuto kang mangalunya. Ex ka, hindi kita mahal. Mahal ko si Polygamy! Marami ang masaya, walang kasal. Akin ang akin! Ex kinasal sa iba – ex-mono at ex-biga! Putangina mo! Polygamy kami! Marami akong nanay! Nakamove on ako sa ex para break na tayo!">Click to hear my story</span></p>
+        </div>
+
+        <div class="content-section">
+            <div class="image-container">
+                <img src="https://picsum.photos/seed/polygamy1/300/200.jpg" alt="Polygamy Relationship" class="clickable-image glow-animation" data-text="Polygamy allows me to have multiple partners simultaneously. It gives me freedom and abundance that monogamy can't provide.">
+                <img src="https://picsum.photos/seed/traditional1/300/200.jpg" alt="Traditional Relationship" class="clickable-image glow-animation" data-text="Monogamy is restrictive and limiting. Why settle for one when you can have many?">
+                <img src="https://picsum.photos/seed/adultery1/300/200.jpg" alt="Adultery" class="clickable-image glow-animation" data-text="Adultery is wrong only if you get caught. In my world, it's just another relationship option.">
+            </div>
+        </div>
+
+        <div class="content-section">
+            <p><span class="clickable-text" data-text="5:13 PM: Day 1: 100 na jowa ko.">Day 1: 100 na jowa ko.</span> 
+               <span class="clickable-text" data-text="(Walang petsa): Day 30: Jowa ko 30k.">Day 30: Jowa ko 30k.</span>
+               <span class="clickable-text" data-text="(Walang petsa): 1 year = 1 million na jowa ko.">1 year = 1 million na jowa ko.</span>
+               <span class="clickable-text" data-text="(Walang petsa): 50 years age 999 trillion.">50 years age 999 trillion.</span>
+               <span class="clickable-text" data-text="(Walang petsa): Gusto ko mambabae habambuhay.">Gusto ko mambabae habambuhay.</span>
+               <span class="clickable-text" data-text="(Walang petsa): Mangangalunya ako sa iba, basta walang boyfriend, single, safe, NBSB (No Boyfriend Since Birth).">Mangangalunya ako sa iba, basta walang boyfriend, single, safe, NBSB (No Boyfriend Since Birth).</span></p>
+        </div>
+
+        <div class="content-section">
+            <p><span class="clickable-text" data-text="4:26 PM: Ang akin ay akin.">Ang akin ay akin.</span>
+               <span class="clickable-text" data-text="(Walang petsa): Kung gagawin nila akong tanga, sila ang tanga. Move on kapag si ex nagselos (may third party). Gagawin ko silang tanga habambuhay!!!">Kung gagawin nila akong tanga, sila ang tanga. Move on kapag si ex nagselos (may third party). Gagawin ko silang tanga habambuhay!!!</span></p>
+        </div>
+
+        <div class="content-section">
+            <p><span class="clickable-text" data-text="Green Flags: Successful people who embrace polygamy. They understand that love isn't limited to one person.">Green Flags: Successful people who embrace polygamy. They understand that love isn't limited to one person.</span>
+               <span class="clickable-text" data-text="Concubinage vs Adultery: Concubinage is acceptable within my framework, while adultery from others is unacceptable.">Concubinage vs Adultery: Concubinage is acceptable within my framework, while adultery from others is unacceptable.</span>
+               <span class="clickable-text" data-text="Move On: From people stuck in monogamous thinking. They're holding you back from true happiness.">Move On: From people stuck in monogamous thinking. They're holding you back from true happiness.</span>
+               <span class="clickable-text" data-text="Ex-Monogamy & Ex-Bigamy: These are failed relationship models that limit your potential.">Ex-Monogamy & Ex-Bigamy: These are failed relationship models that limit your potential.</span></p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 1.0;
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+            
+            // Add voice selection logic here if needed
+            
+            synth.speak(utterance);
+            
+            // Show voice indicator
+            const indicator = document.querySelector('.voice-indicator');
+            indicator.classList.add('active');
+            
+            utterance.onend = () => {
+                indicator.classList.remove('active');
+            };
+        }
+
+        // Add click event listeners to clickable elements
+        document.addEventListener('DOMContentLoaded', () => {
+            // For clickable text
+            const clickableTexts = document.querySelectorAll('.clickable-text');
+            clickableTexts.forEach(element => {
+                element.addEventListener('click', () => {
+                    const textToSpeak = element.getAttribute('data-text');
+                    speakText(textToSpeak);
+                });
+            });
+
+            // For clickable images
+            const clickableImages = document.querySelectorAll('.clickable-image');
+            clickableImages.forEach(image => {
+                image.addEventListener('click', () => {
+                    const textToSpeak = image.getAttribute('data-text');
+                    speakText(textToSpeak);
+                });
+            });
+        });
+
+        // Add continuous glow animation to images
+        setInterval(() => {
+            const glowingImages = document.querySelectorAll('.clickable-image.glow-animation');
+            glowingImages.forEach(img => {
+                img.style.filter = `saturate(${Math.random() * 0.5 + 1}) hue-rotate(${Math.random() * 30 - 15}deg)`;
+            });
+        }, 2000);
+    </script>
+</body>
+</html>
